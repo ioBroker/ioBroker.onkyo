@@ -172,5 +172,5 @@ Example of VIS view
 
 ## License
 The MIT License (MIT)
-Copyright (c) 2014-2026 bluefox <dogafox@gmail.com>,
+Copyright (c) 2014-2027 bluefox <dogafox@gmail.com>,
               2014-2015 Oliver Wagner <owagner@tellerulam.com>
